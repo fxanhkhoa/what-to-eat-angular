@@ -1,5 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { DecimalPipe, DOCUMENT } from '@angular/common';
+import { DecimalPipe, DOCUMENT, registerLocaleData } from '@angular/common';
+import localeEn from '@angular/common/locales/en';
+import localeVi from '@angular/common/locales/vi';
 import { Component, NO_ERRORS_SCHEMA, LOCALE_ID } from '@angular/core';
 import { Title, Meta } from '@angular/platform-browser';
 import { MatIconRegistry } from '@angular/material/icon';
@@ -10,6 +12,9 @@ import { HomeComponent } from './home.component';
 import { DishService } from '@/app/service/dish.service';
 import { IngredientService } from '@/app/service/ingredient.service';
 import { MEAL_CATEGORIES } from '@/enum/dish.enum';
+
+registerLocaleData(localeEn);
+registerLocaleData(localeVi);
 
 @Component({ selector: 'app-contact-section', template: '', standalone: true })
 class ContactSectionStub {}
