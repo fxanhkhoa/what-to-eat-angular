@@ -253,7 +253,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">37,38</context>
+          <context context-type="linenumber">40,41</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/dashboard/website-visit/website-visit.component.html</context>
@@ -955,6 +955,10 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/client.component.html</context>
           <context context-type="linenumber">338,339</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
+          <context context-type="linenumber">71,72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7893476712378473877" datatype="html">
@@ -1896,7 +1900,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">240</context>
+          <context context-type="linenumber">229</context>
         </context-group>
       </trans-unit>
       <trans-unit id="6218637637174693266" datatype="html">
@@ -3006,203 +3010,203 @@
         <source>Visitor Tracking &amp; Analytics</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">9,10</context>
+          <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="177632630368096391" datatype="html">
         <source>Real-time traffic, country breakdown, and visitor interactions</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">10,11</context>
+          <context context-type="linenumber">12,13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="6483680626836794824" datatype="html">
         <source>Date Range</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">17</context>
+          <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3786128724463570346" datatype="html">
         <source>Time Window</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">27</context>
+          <context context-type="linenumber">29</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5661648069736620530" datatype="html">
         <source>Traffic by Country</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">53,54</context>
+          <context context-type="linenumber">56,57</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1514992901739541983" datatype="html">
         <source> Click any country bar below to filter the activity table </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">56</context>
+          <context context-type="linenumber">59</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3643034674790531726" datatype="html">
         <source>Clear <x id="INTERPOLATION" equiv-text="{{ selectedCountryFilter }}"/></source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">62,63</context>
+          <context context-type="linenumber">65,66</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4261686035183042145" datatype="html">
         <source>No country data recorded yet</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">87,88</context>
+          <context context-type="linenumber">81,82</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1486428122336502718" datatype="html">
         <source>Device Breakdown</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">98,99</context>
+          <context context-type="linenumber">93,94</context>
         </context-group>
       </trans-unit>
       <trans-unit id="9126234696785414932" datatype="html">
         <source>Desktop vs Mobile vs Tablet</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">100,102</context>
+          <context context-type="linenumber">95,97</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5590155879913679847" datatype="html">
         <source>No device data</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">120,121</context>
+          <context context-type="linenumber">108,109</context>
         </context-group>
       </trans-unit>
       <trans-unit id="6320412225333383390" datatype="html">
         <source>Top Browsers</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">128,129</context>
+          <context context-type="linenumber">116,117</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7752087345624368695" datatype="html">
         <source>Traffic Trend (Daily)</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">148,149</context>
+          <context context-type="linenumber">137,138</context>
         </context-group>
       </trans-unit>
       <trans-unit id="178401779705869200" datatype="html">
         <source>Volume of visitors and interactions over time</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">150,151</context>
+          <context context-type="linenumber">139,140</context>
         </context-group>
       </trans-unit>
       <trans-unit id="8884230918331878446" datatype="html">
         <source>No timeline data yet</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">171,172</context>
+          <context context-type="linenumber">153,154</context>
         </context-group>
       </trans-unit>
       <trans-unit id="8476223628759044919" datatype="html">
         <source>Top Pages &amp; Actions</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">182,183</context>
+          <context context-type="linenumber">164,165</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3841792527855124434" datatype="html">
         <source>Most active URLs and clicked features</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">184,185</context>
+          <context context-type="linenumber">166,167</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2646039505703891545" datatype="html">
         <source>Popular Pages</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">189,190</context>
+          <context context-type="linenumber">172</context>
         </context-group>
       </trans-unit>
       <trans-unit id="323338315616870495" datatype="html">
         <source>No page view records yet</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">200,201</context>
+          <context context-type="linenumber">185,186</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5023506689288293096" datatype="html">
         <source>Top Clicked Elements</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">206,207</context>
+          <context context-type="linenumber">191,192</context>
         </context-group>
       </trans-unit>
       <trans-unit id="8592810979813952950" datatype="html">
         <source>Visitor Logs</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">228,229</context>
+          <context context-type="linenumber">216,217</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7926122598596712589" datatype="html">
         <source>Detailed visitor records and interaction telemetry</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">233,234</context>
+          <context context-type="linenumber">221,222</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5386463682965462145" datatype="html">
         <source>Visits</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">241</context>
+          <context context-type="linenumber">230</context>
         </context-group>
       </trans-unit>
       <trans-unit id="569285066181689741" datatype="html">
         <source>Clicks</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">242</context>
+          <context context-type="linenumber">231</context>
         </context-group>
       </trans-unit>
       <trans-unit id="6162339764493486612" datatype="html">
         <source>Search IP, country, path...</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">253,254</context>
+          <context context-type="linenumber">238</context>
         </context-group>
       </trans-unit>
       <trans-unit id="527149829175967160" datatype="html">
         <source>Filtering by country: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ selectedCountryFilter }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">269,270</context>
+          <context context-type="linenumber">253,254</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1748116495714559897" datatype="html">
         <source>Clear Filter</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">273,274</context>
+          <context context-type="linenumber">257,258</context>
         </context-group>
       </trans-unit>
       <trans-unit id="9085260088898870371" datatype="html">
         <source> Country / Location </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">290</context>
+          <context context-type="linenumber">275</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7175831147405774690" datatype="html">
         <source> IP Address </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">312</context>
+          <context context-type="linenumber">298</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/dashboard/website-visit/website-visit.component.html</context>
@@ -3213,49 +3217,49 @@
         <source> Event </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">322</context>
+          <context context-type="linenumber">309</context>
         </context-group>
       </trans-unit>
       <trans-unit id="820484705545045048" datatype="html">
         <source>Page View</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">333,334</context>
+          <context context-type="linenumber">322,323</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3158035581938683136" datatype="html">
         <source> Path </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">342</context>
+          <context context-type="linenumber">332</context>
         </context-group>
       </trans-unit>
       <trans-unit id="8796811383919303859" datatype="html">
         <source> Device &amp; Browser </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">352</context>
+          <context context-type="linenumber">344</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1375913333051334272" datatype="html">
         <source> Timestamp </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">368</context>
+          <context context-type="linenumber">361</context>
         </context-group>
       </trans-unit>
       <trans-unit id="662739241074050907" datatype="html">
         <source>No visitor records found</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">383,384</context>
+          <context context-type="linenumber">376,377</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7312877922830095275" datatype="html">
         <source>Try adjusting your search or time window filter</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-tracking/admin-tracking.component.html</context>
-          <context context-type="linenumber">384,385</context>
+          <context context-type="linenumber">377,378</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5829072187577655484" datatype="html">
@@ -3420,10 +3424,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/admin/admin-user/admin-user.component.html</context>
           <context context-type="linenumber">3,4</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">147,148</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2941198503117307737" datatype="html">
@@ -3790,15 +3790,15 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/ingredient-section/ingredient-section.component.html</context>
-          <context context-type="linenumber">150,151</context>
+          <context context-type="linenumber">151,152</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/ingredient-section/ingredient-section.component.html</context>
-          <context context-type="linenumber">152,153</context>
+          <context context-type="linenumber">153,154</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/ingredient-section/ingredient-section.component.html</context>
-          <context context-type="linenumber">154,155</context>
+          <context context-type="linenumber">155,156</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5872074786556948171" datatype="html">
@@ -5231,151 +5231,85 @@
           <context context-type="linenumber">184</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="7703020050683341390" datatype="html">
+        <source>Curated Recipes</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="967510499764666376" datatype="html">
         <source> Hungry? </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">44</context>
+          <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="3037412945258866322" datatype="html">
         <source> Eat What </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">47</context>
+          <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7643761050170716875" datatype="html">
         <source> Unlock a world of dining options and discover your next delicious meal, conveniently and wherever you are </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">55</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4128848185817244052" datatype="html">
-        <source>1000+ Dishes</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">63,64</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5017984440962333157" datatype="html">
-        <source>Top Rated</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">67,68</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="4525190872435397369" datatype="html">
-        <source>Quick &amp; Easy</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">71,72</context>
+          <context context-type="linenumber">34</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4903565739219999323" datatype="html">
         <source>Find Your Meal</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">84,85</context>
+          <context context-type="linenumber">45,46</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4136445830229972723" datatype="html">
         <source>Try Games</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">94,95</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="6539970189329766229" datatype="html">
-        <source>Follow us:</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">100,101</context>
+          <context context-type="linenumber">55,56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="598789626028399324" datatype="html">
         <source>Recipes</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">142,143</context>
+          <context context-type="linenumber">63,64</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3706222784708785028" datatype="html">
-        <source>Rating</source>
+      <trans-unit id="9113906794544800679" datatype="html">
+        <source>Ingredients</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">152,153</context>
+          <context context-type="linenumber">67,68</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/component/dish-detail-dialog/dish-detail-dialog.component.html</context>
+          <context context-type="linenumber">87,88</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3194340843253094883" datatype="html">
-        <source>Smart Search</source>
+      <trans-unit id="3215375267508797258" datatype="html">
+        <source>Bilingual EN &amp; VI</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">163,164</context>
+          <context context-type="linenumber">79</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2436122091038860078" datatype="html">
-        <source>Find anything</source>
+      <trans-unit id="4525190872435397369" datatype="html">
+        <source>Quick &amp; Easy</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">164,165</context>
+          <context context-type="linenumber">83,84</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3763627351285780010" datatype="html">
-        <source>Save Favorites</source>
+      <trans-unit id="6539970189329766229" datatype="html">
+        <source>Follow us:</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">173,174</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="8056406592648751808" datatype="html">
-        <source>Quick access</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">174,175</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="7832134155223029198" datatype="html">
-        <source>Fun Games</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">183,184</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5221398177965257196" datatype="html">
-        <source>Random picks</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">184,185</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="5297155731956190314" datatype="html">
-        <source>AI Suggest</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">193,194</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="1299981020028839643" datatype="html">
-        <source>Personalized</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">194,195</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="3522592715980446384" datatype="html">
-        <source>Trusted by Thousands</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">203,204</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="2906820659421842526" datatype="html">
-        <source>Scroll to explore</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/module/client/home/home.component.html</context>
-          <context context-type="linenumber">226,227</context>
+          <context context-type="linenumber">86,87</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4295710629093033518" datatype="html">
@@ -5445,7 +5379,7 @@
         <source>Scroll to see more</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/module/client/home/ingredient-section/ingredient-section.component.html</context>
-          <context context-type="linenumber">199,200</context>
+          <context context-type="linenumber">200,201</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4579674004676135407" datatype="html">
@@ -6953,13 +6887,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/component/dish-detail-dialog/dish-detail-dialog.component.html</context>
           <context context-type="linenumber">62,63</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="9113906794544800679" datatype="html">
-        <source>Ingredients</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/component/dish-detail-dialog/dish-detail-dialog.component.html</context>
-          <context context-type="linenumber">87,88</context>
         </context-group>
       </trans-unit>
       <trans-unit id="7290374659252540217" datatype="html">

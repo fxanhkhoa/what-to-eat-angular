@@ -16,7 +16,7 @@
             <!-- Eyebrow Pill -->
             <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-[#FFB86A] text-xs font-semibold uppercase tracking-wider">
                 <mat-icon>restaurant_menu</mat-icon>
-                <span i18n>1000+ Dishes</span>
+                <span i18n>Curated Recipes</span>
             </span>
 
             <!-- Main Heading -->
@@ -59,24 +59,24 @@
             <!-- Stats Bar -->
             <div class="w-full max-w-xl mt-6 grid grid-cols-3 gap-4 bg-white/10 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/15 text-white">
                 <div>
-                    <p class="text-2xl sm:text-3xl font-bold text-[#FFB86A]">500+</p>
+                    <p class="text-2xl sm:text-3xl font-bold text-[#FFB86A]">{{ dishCount() !== null ? (dishCount() | number) : '—' }}</p>
                     <p class="text-xs sm:text-sm text-gray-300" i18n>Recipes</p>
                 </div>
                 <div class="border-x border-white/15">
-                    <p class="text-2xl sm:text-3xl font-bold text-[#FFB86A]">10K+</p>
-                    <p class="text-xs sm:text-sm text-gray-300" i18n>Users</p>
+                    <p class="text-2xl sm:text-3xl font-bold text-[#FFB86A]">{{ ingredientCount() !== null ? (ingredientCount() | number) : '—' }}</p>
+                    <p class="text-xs sm:text-sm text-gray-300" i18n>Ingredients</p>
                 </div>
                 <div>
-                    <p class="text-2xl sm:text-3xl font-bold text-[#FFB86A]">4.9</p>
-                    <p class="text-xs sm:text-sm text-gray-300" i18n>Rating</p>
+                    <p class="text-2xl sm:text-3xl font-bold text-[#FFB86A]">{{ mealCategoryCount }}</p>
+                    <p class="text-xs sm:text-sm text-gray-300" i18n>Categories</p>
                 </div>
             </div>
 
             <!-- Trust & Social Bar -->
             <div class="flex flex-wrap items-center justify-center gap-6 pt-4 text-sm text-gray-300">
                 <span class="inline-flex items-center gap-1.5">
-                    <mat-icon class="text-[#F3A446]">favorite</mat-icon>
-                    <span i18n>Top Rated</span>
+                    <mat-icon class="text-[#F3A446]">translate</mat-icon>
+                    <span i18n>Bilingual EN &amp; VI</span>
                 </span>
                 <span class="inline-flex items-center gap-1.5">
                     <mat-icon class="text-[#F3A446]">schedule</mat-icon>

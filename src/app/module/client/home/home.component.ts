@@ -1,12 +1,16 @@
 import {
   Component,
+  DestroyRef,
   inject,
   LOCALE_ID,
   OnDestroy,
   OnInit,
   PLATFORM_ID,
+  signal,
 } from '@angular/core';
-import { DOCUMENT, isPlatformBrowser } from '@angular/common';
+import { DecimalPipe, DOCUMENT, isPlatformBrowser } from '@angular/common';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { catchError, of } from 'rxjs';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule, MatIconRegistry } from '@angular/material/icon';
 import { DomSanitizer, Title, Meta } from '@angular/platform-browser';
@@ -15,10 +19,14 @@ import { DishSectionComponent } from './dish-section/dish-section.component';
 import { GameSectionComponent } from './game-section/game-section.component';
 import { IngredientSectionComponent } from './ingredient-section/ingredient-section.component';
 import { QuoteSectionComponent } from './quote-section/quote-section.component';
+import { DishService } from '@/app/service/dish.service';
+import { IngredientService } from '@/app/service/ingredient.service';
+import { MEAL_CATEGORIES } from '@/enum/dish.enum';
 import { environment } from '@/environments/environment';
 @Component({
   selector: 'app-home',
   imports: [
+    DecimalPipe,
     MatButtonModule,
     MatIconModule,
     DishSectionComponent,
@@ -36,9 +44,15 @@ export class HomeComponent implements OnInit, OnDestroy {
   private titleService = inject(Title);
   private metaService = inject(Meta);
   private document = inject(DOCUMENT);
+  private dishService = inject(DishService);
+  private ingredientService = inject(IngredientService);
+  private destroyRef = inject(DestroyRef);
 
   localeId = inject(LOCALE_ID);
   platformId = inject(PLATFORM_ID);
+  dishCount = signal<number | null>(null);
+  ingredientCount = signal<number | null>(null);
+  readonly mealCategoryCount = Object.values(MEAL_CATEGORIES).length;
 
   constructor() {
     this.iconRegistry.addSvgIcon(
@@ -55,6 +69,7 @@ export class HomeComponent implements OnInit, OnDestroy {
   }
 
   ngOnInit(): void {
+    this.loadStats();
     const locale = this.localeId;
     this.addOrUpdateCanonicalLink();
     this.addHrefLangLinks();
@@ -153,6 +168,32 @@ export class HomeComponent implements OnInit, OnDestroy {
         content: 'https://eatwhat.io.vn/assets/images/og-image.png',
       });
     }
+  }
+
+  private loadStats(): void {
+    this.dishService
+      .findAll({ page: 1, limit: 1 })
+      .pipe(
+        catchError(() => of(null)),
+        takeUntilDestroyed(this.destroyRef)
+      )
+      .subscribe((res) => {
+        if (res) {
+          this.dishCount.set(res.count);
+        }
+      });
+
+    this.ingredientService
+      .findAll({ page: 1, limit: 1 })
+      .pipe(
+        catchError(() => of(null)),
+        takeUntilDestroyed(this.destroyRef)
+      )
+      .subscribe((res) => {
+        if (res) {
+          this.ingredientCount.set(res.count);
+        }
+      });
   }
 
   private addOrUpdateCanonicalLink() {

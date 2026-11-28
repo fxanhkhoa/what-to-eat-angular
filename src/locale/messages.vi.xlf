@@ -4811,22 +4811,22 @@
                     <context context-type="linenumber">55</context>
                 </context-group>
             </trans-unit>
-            <trans-unit id="4128848185817244052" datatype="html">
-                <source>1000+ Dishes</source>
-                <target>1000+ Món Ăn</target>
+            <trans-unit id="7703020050683341390" datatype="html">
+                <source>Curated Recipes</source>
+                <target>Công Thức Chọn Lọc</target>
                 <context-group purpose="location">
                     <context context-type="sourcefile">
                         src/app/module/client/home/home.component.html</context>
-                    <context context-type="linenumber">63,64</context>
+                    <context context-type="linenumber">19,20</context>
                 </context-group>
             </trans-unit>
-            <trans-unit id="5017984440962333157" datatype="html">
-                <source>Top Rated</source>
-                <target>Đánh Giá Cao</target>
+            <trans-unit id="3215375267508797258" datatype="html">
+                <source>Bilingual EN &amp; VI</source>
+                <target>Song Ngữ Anh - Việt</target>
                 <context-group purpose="location">
                     <context context-type="sourcefile">
                         src/app/module/client/home/home.component.html</context>
-                    <context context-type="linenumber">67,68</context>
+                    <context context-type="linenumber">79</context>
                 </context-group>
             </trans-unit>
             <trans-unit id="4525190872435397369" datatype="html">
@@ -4871,16 +4871,7 @@
                 <context-group purpose="location">
                     <context context-type="sourcefile">
                         src/app/module/client/home/home.component.html</context>
-                    <context context-type="linenumber">142,143</context>
-                </context-group>
-            </trans-unit>
-            <trans-unit id="3706222784708785028" datatype="html">
-                <source>Rating</source>
-                <target>Đánh Giá</target>
-                <context-group purpose="location">
-                    <context context-type="sourcefile">
-                        src/app/module/client/home/home.component.html</context>
-                    <context context-type="linenumber">152,153</context>
+                    <context context-type="linenumber">63</context>
                 </context-group>
             </trans-unit>
             <trans-unit id="3194340843253094883" datatype="html">

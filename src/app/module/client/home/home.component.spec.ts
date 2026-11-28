@@ -1,11 +1,20 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { DOCUMENT } from '@angular/common';
+import { DecimalPipe, DOCUMENT, registerLocaleData } from '@angular/common';
+import localeEn from '@angular/common/locales/en';
+import localeVi from '@angular/common/locales/vi';
 import { Component, NO_ERRORS_SCHEMA, LOCALE_ID } from '@angular/core';
 import { Title, Meta } from '@angular/platform-browser';
 import { MatIconRegistry } from '@angular/material/icon';
 import { NoopAnimationsModule } from '@angular/platform-browser/animations';
+import { of, throwError } from 'rxjs';
 
 import { HomeComponent } from './home.component';
+import { DishService } from '@/app/service/dish.service';
+import { IngredientService } from '@/app/service/ingredient.service';
+import { MEAL_CATEGORIES } from '@/enum/dish.enum';
+
+registerLocaleData(localeEn);
+registerLocaleData(localeVi);
 
 @Component({ selector: 'app-contact-section', template: '', standalone: true })
 class ContactSectionStub {}
@@ -25,6 +34,7 @@ class QuoteSectionStub {}
 const overrides = {
   set: {
     imports: [
+      DecimalPipe,
       ContactSectionStub,
       DishSectionStub,
       GameSectionStub,
@@ -42,11 +52,24 @@ describe('HomeComponent (en locale)', () => {
   let metaService: Meta;
   let doc: Document;
   let addSvgIconSpy: jasmine.Spy;
+  let dishServiceSpy: jasmine.SpyObj<DishService>;
+  let ingredientServiceSpy: jasmine.SpyObj<IngredientService>;
 
   beforeEach(async () => {
+    dishServiceSpy = jasmine.createSpyObj('DishService', ['findAll']);
+    dishServiceSpy.findAll.and.returnValue(of({ data: [], count: 420 }));
+    ingredientServiceSpy = jasmine.createSpyObj('IngredientService', [
+      'findAll',
+    ]);
+    ingredientServiceSpy.findAll.and.returnValue(of({ data: [], count: 185 }));
+
     await TestBed.configureTestingModule({
       imports: [HomeComponent, NoopAnimationsModule],
-      providers: [{ provide: LOCALE_ID, useValue: 'en' }],
+      providers: [
+        { provide: LOCALE_ID, useValue: 'en' },
+        { provide: DishService, useValue: dishServiceSpy },
+        { provide: IngredientService, useValue: ingredientServiceSpy },
+      ],
     })
       .overrideComponent(HomeComponent, overrides)
       .compileComponents();
@@ -178,6 +201,51 @@ describe('HomeComponent (en locale)', () => {
   it('should not throw on ngOnDestroy when structured-data script is absent', () => {
     expect(() => component.ngOnDestroy()).not.toThrow();
   });
+
+  it('should load live dish and ingredient counts and render them', () => {
+    expect(dishServiceSpy.findAll).toHaveBeenCalledWith({ page: 1, limit: 1 });
+    expect(ingredientServiceSpy.findAll).toHaveBeenCalledWith({
+      page: 1,
+      limit: 1,
+    });
+    expect(component.dishCount()).toBe(420);
+    expect(component.ingredientCount()).toBe(185);
+    const text = fixture.nativeElement.textContent;
+    expect(text).toContain('420');
+    expect(text).toContain('185');
+  });
+
+  it('should expose and render the meal category count', () => {
+    const expectedCount = Object.values(MEAL_CATEGORIES).length;
+    expect(component.mealCategoryCount).toBe(expectedCount);
+    expect(fixture.nativeElement.textContent).toContain(String(expectedCount));
+  });
+
+  it('should fall back to em-dash when dish or ingredient stats fail to load', () => {
+    dishServiceSpy.findAll.and.returnValue(
+      throwError(() => new Error('network error'))
+    );
+    ingredientServiceSpy.findAll.and.returnValue(
+      throwError(() => new Error('network error'))
+    );
+    component.dishCount.set(null);
+    component.ingredientCount.set(null);
+
+    expect(() => component.ngOnInit()).not.toThrow();
+    fixture.detectChanges();
+
+    expect(component.dishCount()).toBeNull();
+    expect(component.ingredientCount()).toBeNull();
+    expect(fixture.nativeElement.textContent).toContain('—');
+  });
+
+  it('should not render unverified static vanity claims', () => {
+    const text = fixture.nativeElement.textContent;
+    expect(text).not.toContain('10K+');
+    expect(text).not.toContain('4.9');
+    expect(text).not.toContain('1000+ Dishes');
+    expect(text).not.toContain('Top Rated');
+  });
 });
 
 describe('HomeComponent (vi locale)', () => {
@@ -186,11 +254,24 @@ describe('HomeComponent (vi locale)', () => {
   let titleService: Title;
   let metaService: Meta;
   let doc: Document;
+  let dishServiceSpy: jasmine.SpyObj<DishService>;
+  let ingredientServiceSpy: jasmine.SpyObj<IngredientService>;
 
   beforeEach(async () => {
+    dishServiceSpy = jasmine.createSpyObj('DishService', ['findAll']);
+    dishServiceSpy.findAll.and.returnValue(of({ data: [], count: 420 }));
+    ingredientServiceSpy = jasmine.createSpyObj('IngredientService', [
+      'findAll',
+    ]);
+    ingredientServiceSpy.findAll.and.returnValue(of({ data: [], count: 185 }));
+
     await TestBed.configureTestingModule({
       imports: [HomeComponent, NoopAnimationsModule],
-      providers: [{ provide: LOCALE_ID, useValue: 'vi' }],
+      providers: [
+        { provide: LOCALE_ID, useValue: 'vi' },
+        { provide: DishService, useValue: dishServiceSpy },
+        { provide: IngredientService, useValue: ingredientServiceSpy },
+      ],
     })
       .overrideComponent(HomeComponent, overrides)
       .compileComponents();
